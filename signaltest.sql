@@ -1,0 +1,1 @@
+--This empty SQL file is meant to be a test
